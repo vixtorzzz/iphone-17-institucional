@@ -61,7 +61,8 @@ iphone-17-institucional/
 │   │   ├── Hero.jsx
 │   │   ├── Intro.jsx
 │   │   ├── Highlights.jsx
-│   │   └── Colors.jsx
+│   │   ├── Colors.jsx
+|   |   └── Footer.jsx
 │   │
 │   ├── App.jsx
 │   ├── main.jsx
