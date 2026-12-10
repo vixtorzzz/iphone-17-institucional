@@ -85,7 +85,7 @@ function Highlights() {
           <div className="grid grid-cols-3 gap-6">
             {camera_specs.map((camera_spec, camera_index) => (
               <div
-                className="bg-gray-900 rounded-2xl p-8 hover:scale-105 transition-all duration-105"
+                className="bg-gray-900 rounded-2xl p-8 hover:scale-105 transition-all duration-200"
                 key={camera_index}
               >
                 <div className={`${camera_spec.color} text-4xl font-bold mb-4`}>
